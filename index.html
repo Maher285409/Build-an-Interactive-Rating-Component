@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build an Interactive Rating Component</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="firstbox">
+            <img src="icon-star.svg" alt="there exist an icon" class="star-icon">
+            <h1>How did we do?</h1>
+            <p>Please let us know how we did with your
+                support request. All feedback is appreciated
+                to help us improve our offering!
+            </p>
+            <div class="ratings">
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>4</button>
+                <button>5</button>
+            </div>
+            <div class="submit-btn">
+                <button id="submit">SUBMIT</button>
+            </div>
+        </div>
+
+
+        <div class="secondbox hidden">
+            <img src="illustration-thank-you.svg" alt="there exist a logo">
+            <p id="result">You selected X out of 5</p>
+            <h2>Thank you!</h2>
+            <p>we appreciated you taking the time to give a rating.
+                if you need more support. don't hesitate to get in touch!
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
